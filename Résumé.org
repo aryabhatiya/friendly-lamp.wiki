@@ -16,7 +16,7 @@
 *** Technology Stack
 
     | Javascript, Clojurescript | React, Redux, nodejs          | Functional Programming                    |
-    | Java, Clojure             | Micro services, GraphQL, Rest | Communication Sequential Processing (CSP) |
+    | Java, Clojure, Scala             | Micro services, GraphQL, Rest | Communication Sequential Processing (CSP) |
     | Redis, Prostgresql        | ACID Transaction              | Relational Programming                    |
     | Mocha, Chi, JUnit         | Clojure Specs                 | Property based testing                    |
     | Docker, Shell             | Xen Virtualization             | Virtual Desktop (VDI)                     |
