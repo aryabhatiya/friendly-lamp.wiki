@@ -1,7 +1,7 @@
-* Friendly Lamp
-A Fullstack Architecture for next generation platform. This project is a reference
-project where I am trying to demonstrate past experiences and guideline how to develop
-and manage complexity of large distributed web applications.
+* Jabir Aryabhatiya
+  aryabhatiya.aljebra@gmail.com
+  10234234332
+  H# X, #R Y, ABCD.
 
 * Reference projects and key responsibilities
 ** Swapno Re-seller based prepaid Billing system
