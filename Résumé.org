@@ -1,7 +1,5 @@
 * Jabir Aryabhatiya
   aryabhatiya.aljebra@gmail.com
-  10234234332
-  H# X, #R Y, ABCD.
 
 * Reference projects and key responsibilities
 ** Swapno Re-seller based prepaid Billing system
